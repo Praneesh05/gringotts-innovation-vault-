@@ -1,0 +1,324 @@
+/* Magical Design System - Gringotts Innovation Vault
+Colors inspired by wizarding world: Golden magic, Deep navy mystery, Parchment wisdom
+All colors MUST be HSL.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+  
+  .text-shadow-md {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  }
+  
+  .text-shadow-glow {
+    text-shadow: 0 0 10px rgba(198, 168, 42, 0.8), 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .text-shadow-navy {
+    text-shadow: 0 2px 4px rgba(45, 55, 120, 0.6);
+  }
+  
+  .animate-text-glow {
+    animation: text-glow 3s ease-in-out infinite;
+  }
+  
+  .animate-text-float {
+    animation: text-float 4s ease-in-out infinite;
+  }
+  
+  .animate-candleflicker {
+    animation: candleflicker 4s ease-in-out infinite;
+  }
+  
+  .animate-glow-pulse {
+    animation: glow-pulse 3s ease-in-out infinite;
+  }
+  
+  .drop-shadow-glow {
+    filter: drop-shadow(0 0 10px rgba(198, 168, 42, 0.6));
+  }
+}
+
+@keyframes candleflicker {
+  0%, 100% { opacity: 0.3; }
+  25% { opacity: 0.7; }
+  50% { opacity: 0.4; }
+  75% { opacity: 0.8; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { 
+    opacity: 0.2; 
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.5; 
+    transform: scale(1.05);
+  }
+}
+
+@keyframes text-glow {
+  0%, 100% { 
+    text-shadow: 0 0 10px rgba(198, 168, 42, 0.5), 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  50% { 
+    text-shadow: 0 0 20px rgba(198, 168, 42, 0.8), 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@keyframes text-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@layer base {
+  :root {
+    /* Dark Enchanted Library Palette */
+    --background: 220 50% 8%; /* Deep mystical dark */
+    --foreground: 45 85% 92%; /* Warm golden text */
+    --black: 0 0% 0%;
+    --card: 220 40% 12%; /* Dark magical cards */
+    --card-foreground: 45 85% 90%;
+
+    --popover: 220 40% 12%;
+    --popover-foreground: 45 85% 90%;
+
+    --primary: 45 85% 70%; /* Bright magical gold */
+    --primary-foreground: 220 50% 8%;
+
+    --secondary: 220 30% 18%; /* Dark magical secondary */
+    --secondary-foreground: 45 85% 90%;
+
+    --muted: 220 40% 15%;
+    --muted-foreground: 45 60% 75%;
+
+    --accent: 45 85% 70%;
+    --accent-foreground: 220 50% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 45 85% 90%;
+
+    --border: 220 30% 20%;
+    --input: 220 30% 20%;
+    --ring: 45 85% 70%;
+
+    /* Enhanced Magical Effects for Dark Theme */
+    --magical-gold: 45 85% 70%;
+    --magical-gold-glow: 45 100% 80%;
+    --magical-navy: 220 60% 15%;
+    --magical-navy-deep: 220 70% 8%;
+    --parchment: 35 25% 88%; /* Light parchment for contrast */
+    --parchment-aged: 35 20% 82%;
+    
+    /* Dark magical gradients */
+    --gradient-magical: linear-gradient(135deg, hsl(var(--magical-gold)), hsl(var(--magical-gold-glow)));
+    --gradient-mystical: linear-gradient(180deg, hsl(var(--magical-navy-deep)), hsl(var(--magical-navy)));
+    --gradient-parchment: linear-gradient(145deg, hsl(var(--parchment)), hsl(var(--parchment-aged)));
+    
+    /* Enhanced shadows & glows for dark theme */
+    --shadow-magical: 0 0 40px hsl(var(--magical-gold) / 0.6);
+    --shadow-mystical: 0 15px 50px hsl(var(--magical-navy-deep) / 0.8);
+    --glow-golden: 0 0 30px hsl(var(--magical-gold-glow) / 0.8);
+    --glow-candlelight: 0 0 50px hsl(30 100% 70% / 0.4);
+    
+    /* Animations */
+    --transition-magical: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-enchanted: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark magical theme - Enchanted library at night */
+    --background: 220 70% 8%; /* Deep mystical night */
+    --foreground: 45 85% 90%; /* Golden glow text */
+    --card: 220 60% 12%;
+    --card-foreground: 45 85% 90%;
+
+    --popover: 220 60% 12%;
+    --popover-foreground: 45 85% 90%;
+
+    --primary: 45 85% 70%;
+    --primary-foreground: 220 70% 8%;
+
+    --secondary: 220 40% 20%;
+    --secondary-foreground: 45 85% 90%;
+
+    --muted: 220 50% 15%;
+    --muted-foreground: 45 60% 70%;
+
+    --accent: 45 85% 70%;
+    --accent-foreground: 220 70% 8%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 45 85% 90%;
+
+    --border: 220 40% 20%;
+    --input: 220 40% 20%;
+    --ring: 45 85% 70%;
+    
+    /* Dark magical adjustments */
+    --magical-gold: 45 85% 70%;
+    --magical-gold-glow: 45 100% 80%;
+    --magical-navy: 220 60% 15%;
+    --magical-navy-deep: 220 70% 8%;
+    --parchment: 220 60% 12%;
+    --parchment-aged: 220 50% 15%;
+    
+    --shadow-magical: 0 0 40px hsl(var(--magical-gold) / 0.6);
+    --glow-golden: 0 0 30px hsl(var(--magical-gold-glow) / 0.8);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-serif;
+    background: 
+      radial-gradient(circle at 15% 85%, hsl(30 100% 70% / 0.1) 0%, transparent 25%),
+      radial-gradient(circle at 85% 15%, hsl(30 100% 70% / 0.08) 0%, transparent 25%),
+      radial-gradient(circle at 50% 50%, hsl(220 70% 8%) 0%, hsl(220 80% 4%) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  /* Magical Typography */
+  .font-magical {
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+  }
+  
+  .font-serif {
+    font-family: 'Crimson Text', serif;
+  }
+  
+  /* Magical Effects */
+  .magical-glow {
+    filter: drop-shadow(var(--glow-golden));
+  }
+  
+  .magical-float {
+    animation: magical-float 3s ease-in-out infinite;
+  }
+  
+  .sparkle-effect {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .sparkle-effect::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, hsl(var(--magical-gold) / 0.3), transparent);
+    animation: sparkle-sweep 2s infinite;
+  }
+  
+  /* Scroll Animations */
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: var(--transition-enchanted);
+  }
+  
+  .scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  /* Enhanced Magical Keyframes */
+  @keyframes magical-float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(1deg); }
+  }
+  
+  @keyframes sparkle-sweep {
+    0% { left: -100%; }
+    100% { left: 100%; }
+  }
+  
+  @keyframes book-open {
+    0% { transform: rotateY(0deg); }
+    100% { transform: rotateY(-15deg); }
+  }
+  
+  @keyframes candleflicker {
+    0%, 100% { 
+      opacity: 1; 
+      filter: drop-shadow(0 0 15px hsl(30 100% 70% / 0.6));
+    }
+    25% { 
+      opacity: 0.9; 
+      filter: drop-shadow(0 0 20px hsl(30 100% 70% / 0.8));
+    }
+    50% { 
+      opacity: 0.95; 
+      filter: drop-shadow(0 0 10px hsl(30 100% 70% / 0.4));
+    }
+    75% { 
+      opacity: 0.85; 
+      filter: drop-shadow(0 0 25px hsl(30 100% 70% / 0.9));
+    }
+  }
+  
+  @keyframes chandelier-sway {
+    0%, 100% { transform: rotate(0deg) translateY(0px); }
+    25% { transform: rotate(0.5deg) translateY(-2px); }
+    50% { transform: rotate(0deg) translateY(-1px); }
+    75% { transform: rotate(-0.5deg) translateY(-2px); }
+  }
+  
+  @keyframes particle-float {
+    0% { transform: translateY(0px) scale(1); opacity: 1; }
+    100% { transform: translateY(-100px) scale(0); opacity: 0; }
+  }
+  
+  @keyframes chain-swing {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(1deg); }
+  }
+  
+  @keyframes candle-wax-drip {
+    0% { height: 0px; opacity: 0; }
+    50% { opacity: 1; }
+    100% { height: 20px; opacity: 0.7; }
+  }
+}
