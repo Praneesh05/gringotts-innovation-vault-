@@ -323,7 +323,6 @@ const Index = () => {
               </motion.div>
             </div>
 
-
             <div className="prose prose-lg max-w-none text-magical-navy-deep"style={{color:"black"}}>
               <motion.p 
                 className="text-center mt-4 text-magical-navy-deep font-medium text-shadow-sm"
