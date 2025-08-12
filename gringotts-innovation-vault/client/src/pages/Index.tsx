@@ -490,9 +490,7 @@ const Index = () => {
                 <ul className="space-y-2 text-magical-navy-deep font-medium">
                   {[
                     "• Teams must consist of 2-3 members maximum",
-                    "• All participants must register before the deadline",
-                    "• Magical tools and equipment will be provided",
-                    "• Outside magical assistance is strictly forbidden"
+                    "• All participants must register before the deadline"
                   ].map((rule, index) => (
                     <motion.li
                       key={index}
