@@ -265,8 +265,7 @@ const Index = () => {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.5 }}
                 >
-                  <strong>August 30, 2024
-                  <br />24 Hours of Magic</strong>
+                  <strong>August 30, 2024</strong>
                 </motion.p>
               </motion.div>
 
@@ -292,8 +291,7 @@ const Index = () => {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.6 }}
                 >
-                  <strong>St. Joseph's College Of Engineering
-                  <br />Innovation Wing</strong>
+                  <strong>St. Joseph's College Of Engineering</strong>
                 </motion.p>
               </motion.div>
 
@@ -319,8 +317,7 @@ const Index = () => {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.7 }}
                 >
-                  <strong>Teams of 3-4
-                  <br/>All skill levels welcome</strong>
+                  <strong>Teams of 3-4</strong>
                   
                 </motion.p>
               </motion.div>
