@@ -35,9 +35,9 @@ const Index = () => {
     {
       title: "Round Overview",
       content: `Welcome to "Unlock the Vaults" - the first challenge in your magical journey.
-      
+
       This round tests your ability to think creatively and solve complex problems under pressure.
-      
+
       Teams will face a series of enchanted puzzles that require both logical thinking and innovative approaches.`
     },
     {
@@ -46,19 +46,19 @@ const Index = () => {
       • Team Size: 3-4 magical minds working together
       • Venue: The Grand Hall of Mysteries
       • Equipment: All magical tools provided
-      
+
       Prepare to unlock secrets that have been hidden for centuries!`
     },
     {
       title: "Judging Criteria",
       content: `Your performance will be evaluated on:
-      
+
       🎯 Innovation & Creativity (30%)
       🧠 Problem-Solving Approach (25%)
       ⚡ Speed & Efficiency (20%)
       🤝 Team Collaboration (15%)
       🎭 Presentation Style (10%)
-      
+
       Remember: The most magical solutions often come from thinking outside the vault!`
     }
   ];
@@ -67,9 +67,9 @@ const Index = () => {
     {
       title: "Vision Quest",
       content: `"Vault of Vision" - Where your magical innovations come to life!
-      
+
       Present your breakthrough ideas that could revolutionize the wizarding world.
-      
+
       This is your chance to demonstrate how your magical innovations can solve real-world challenges.`
     },
     {
@@ -78,19 +78,19 @@ const Index = () => {
       • Audience: Panel of magical innovation experts
       • Format: Live demonstration preferred
       • Visual Aids: Magical projections encouraged
-      
+
       Show us the future of magical innovation!`
     },
     {
       title: "Evaluation Matrix",
       content: `Your magical vision will be assessed on:
-      
+
       🌟 Innovation Impact (35%)
       🔮 Technical Feasibility (25%)
       💡 Market Potential (20%)
       🎪 Presentation Quality (15%)
       ⚡ Implementation Plan (5%)
-      
+
       The winning vision will receive funding to make their magical dreams reality!`
     }
   ];
@@ -107,7 +107,7 @@ const Index = () => {
     <div className="min-h-screen relative">
       {/* Enchanted Background with Chandeliers and Candles */}
       <EnchantedBackground />
-      
+
       <div className="relative z-10">
         {/* Header */}
         <motion.header
@@ -181,7 +181,7 @@ const Index = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            
+
             <motion.h2 
               className="text-4xl md:text-6xl font-magical text-magical-gold mb-4 drop-shadow-glow"
               animate={{
@@ -230,34 +230,39 @@ const Index = () => {
         {/* Event Overview */}
         <section id="overview">
           <ScrollContainer>
-            <div className="text-center mb-8">
-              <motion.h2 
-                className="text-3xl font-magical text-magical-gold mb-4 text-shadow-glow animate-text-glow"
-                style={{color:"black"}}
-                initial={{ opacity: 0, y: -30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, type: "spring", stiffness: 200 }}
+            <motion.h2 
+              className="text-3xl md:text-4xl font-magical text-center mb-8 text-magical-navy-deep font-bold text-shadow-lg"
+              initial={{ opacity: 0, y: -20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+            >
+              Event Overview
+            </motion.h2>
+
+            <div className="grid md:grid-cols-3 gap-8 mb-8">
+              {/* When */}
+              <motion.div
+                className="text-center"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1, duration: 0.6 }}
+                viewport={{ once: true }}
               >
-                Event Overview
-              </motion.h2>
-            </div>
-            
-            <div className="grid md:grid-cols-3 gap-6 mb-8" style={{color:"black"}}>
-              {/* WHEN */}
-              <motion.div className="text-center p-4" whileHover={{ scale: 1.05 }}>
-                <motion.div
-                  animate={{ rotate: [0, 5, -5, 0] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                <motion.div 
+                  className="flex justify-center mb-4"
+                  whileHover={{ scale: 1.2, rotate: 360 }}
+                  transition={{ duration: 0.5 }}
                 >
-                  <Calendar className="w-12 h-12 mx-auto mb-3 text-magical-gold drop-shadow-glow" />
+                  <Calendar className="h-12 w-12 text-magical-gold" />
                 </motion.div>
-                <motion.h4
-                  className="text-center text-lg leading-relaxed text-magical-navy-deep font-medium text-shadow-md"
+                <motion.h4 
+                  className="text-xl font-semibold mb-2 text-magical-navy-deep font-magical"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  transition={{ delay: 0.3 }}
+                  transition={{ delay: 0.4 }}
                 >
-                  <strong>When</strong>
+                  When
                 </motion.h4>
                 <motion.p
                   className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
@@ -269,24 +274,31 @@ const Index = () => {
                 </motion.p>
               </motion.div>
 
-              {/* WHERE */}
-              <motion.div className="text-center p-4" whileHover={{ scale: 1.05 }}>
-                <motion.div
-                  animate={{ y: [-2, 2, -2] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+              {/* Where */}
+              <motion.div
+                className="text-center"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.6 }}
+                viewport={{ once: true }}
+              >
+                <motion.div 
+                  className="flex justify-center mb-4"
+                  whileHover={{ scale: 1.2, rotate: 360 }}
+                  transition={{ duration: 0.5 }}
                 >
-                  <MapPin className="w-12 h-12 mx-auto mb-3 text-magical-gold drop-shadow-glow" />
+                  <MapPin className="h-12 w-12 text-magical-gold" />
                 </motion.div>
-                <motion.h4
-                  className="text-center text-lg leading-relaxed text-magical-navy-deep font-medium text-shadow-md"
+                <motion.h4 
+                  className="text-xl font-semibold mb-2 text-magical-navy-deep font-magical"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  transition={{ delay: 0.4 }}
+                  transition={{ delay: 0.5 }}
                 >
-                  <strong>Where</strong>
+                  Where
                 </motion.h4>
                 <motion.p
-                  className="text-center text-lg leading-relaxed text-magical-navy-deep text-shadow-sm font-medium"
+                  className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.6 }}
@@ -295,30 +307,37 @@ const Index = () => {
                 </motion.p>
               </motion.div>
 
-              {/* WHO */}
-              <motion.div className="text-center p-4" whileHover={{ scale: 1.05 }}>
-                <motion.div
-                  animate={{ scale: [1, 1.1, 1] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              {/* Who */}
+              <motion.div
+                className="text-center"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.3, duration: 0.6 }}
+                viewport={{ once: true }}
+              >
+                <motion.div 
+                  className="flex justify-center mb-4"
+                  whileHover={{ scale: 1.2, rotate: 360 }}
+                  transition={{ duration: 0.5 }}
                 >
-                  <Users className="w-12 h-12 mx-auto mb-3 text-magical-gold drop-shadow-glow" />
+                  <Users className="h-12 w-12 text-magical-gold" />
                 </motion.div>
-                <motion.h4
-                  className="text-center text-lg leading-relaxed text-magical-navy-deep font-medium text-shadow-md"
+                <motion.h4 
+                  className="text-xl font-semibold mb-2 text-magical-navy-deep font-magical"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  transition={{ delay: 0.5 }}
+                  transition={{ delay: 0.6 }}
                 >
-                  <strong>Who</strong>
+                  Who
                 </motion.h4>
                 <motion.p
-                  className="text-center text-lg leading-relaxed text-magical-navy-deep text-shadow-sm font-medium"
+                  className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.7 }}
                 >
                   <strong>Teams of 3-4</strong>
-                  
+
                 </motion.p>
               </motion.div>
             </div>
@@ -342,7 +361,7 @@ const Index = () => {
         <section id="register">
           <motion.div
             className="text-center "
-            
+
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
@@ -435,26 +454,23 @@ const Index = () => {
         <section id="rules"
           style={{color:"black"}}>
           <ScrollContainer>
-            <div className="text-center mb-8"
-              >
-              <motion.div
-                animate={{ rotate: [0, 5, -5, 0] }}
-                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <Scroll className="w-12 h-12 mx-auto mb-4 text-magical-gold drop-shadow-glow" />
-              </motion.div>
-              <motion.h2 
-                className="text-3xl font-magical text-magical-gold mb-4 text-shadow-glow animate-text-glow"
-                
-                initial={{ opacity: 0, y: -20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-              >
-                Sacred Rules of the Vault
-              </motion.h2>
-            </div>
-            
+            <motion.div
+              animate={{ rotate: [0, 5, -5, 0] }}
+              transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            >
+              <Scroll className="w-12 h-12 mx-auto mb-4 text-magical-gold drop-shadow-glow" />
+            </motion.div>
+            <motion.h2 
+              className="text-3xl font-magical text-magical-gold mb-4 text-shadow-glow animate-text-glow"
+
+              initial={{ opacity: 0, y: -20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+            >
+              Sacred Rules of the Vault
+            </motion.h2>
+
             <div className="space-y-6 text-center text-magical-gold text-shadow-glow animate-text-glow">
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
@@ -491,7 +507,7 @@ const Index = () => {
                   ))}
                 </ul>
               </motion.div>
-              
+
               <motion.div
                 initial={{ opacity: 0, x: 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -527,7 +543,7 @@ const Index = () => {
                   ))}
                 </ul>
               </motion.div>
-              
+
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -719,14 +735,14 @@ const Index = () => {
               </div>
               <div className="h-px bg-magical-gold/30 flex-1" />
             </div>
-            
+
             <p className="text-magical-gold font-magical mb-2">
               © 2024 Gringotts Innovation Vault
             </p>
             <p className="text-sm text-secondary-foreground/80">
               Where Genius Dares and Magic Decides
             </p>
-            
+
             <div className="mt-4 flex justify-center space-x-4">
               {['🔮', '⚡', '🌟', '✨'].map((icon, index) => (
                 <motion.span
