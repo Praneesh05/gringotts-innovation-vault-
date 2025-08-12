@@ -7,7 +7,7 @@ interface RegistrationButtonProps {
 
 export const RegistrationButton = ({ registrationLink }: RegistrationButtonProps) => {
   const handleClick = () => {
-    window.open(registrationLink, '_blank');
+    window.open('https://forms.gle/gxCFps12defDnnaSA', '_blank');
   };
 
   return (

@@ -43,7 +43,7 @@ const Index = () => {
     {
       title: "Challenge Format",
       content: `• Duration: 2 hours of intensive problem-solving
-      • Team Size: 3-4 magical minds working together
+      • Team Size: 2-3 magical minds working together
       • Venue: The Grand Hall of Mysteries
       • Equipment: All magical tools provided
 
@@ -336,7 +336,7 @@ const Index = () => {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.7 }}
                 >
-                  <strong>Teams of 3-4</strong>
+                  <strong>Teams of 2-3</strong>
 
                 </motion.p>
               </motion.div>
@@ -489,7 +489,7 @@ const Index = () => {
                 </motion.h3>
                 <ul className="space-y-2 text-magical-navy-deep font-medium">
                   {[
-                    "• Teams must consist of 3-4 members maximum",
+                    "• Teams must consist of 2-3 members maximum",
                     "• All participants must register before the deadline",
                     "• Magical tools and equipment will be provided",
                     "• Outside magical assistance is strictly forbidden"
