@@ -326,17 +326,6 @@ const Index = () => {
 
             <div className="prose prose-lg max-w-none text-magical-navy-deep"style={{color:"black"}}>
               <motion.p 
-                className="text-center text-lg leading-relaxed text-magical-navy-deep font-medium text-shadow-md"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.8, duration: 0.8 }}
-              >
-                The Gringotts Innovation Vault is more than just a competition—it's a gathering of the most innovative minds 
-                in the magical community. Participants will face challenges that test not only their magical abilities but 
-                their capacity to think beyond conventional spellcasting.
-              </motion.p>
-              
-              <motion.p 
                 className="text-center mt-4 text-magical-navy-deep font-medium text-shadow-sm"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
