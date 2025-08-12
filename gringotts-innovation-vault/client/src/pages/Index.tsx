@@ -526,7 +526,6 @@ const Index = () => {
                 <ul className="space-y-2 text-magical-navy-deep font-medium">
                   {[
                     "• Respect all fellow innovators and their magical creations",
-                    "• No dark magic or forbidden spells allowed",
                     "• All solutions must be original and created during the event",
                     "• Plagiarism or magical theft will result in immediate disqualification"
                   ].map((rule, index) => (
@@ -562,9 +561,7 @@ const Index = () => {
                 <ul className="space-y-2 text-magical-navy-deep font-medium">
                   {[
                     "• Decisions by the Council of Innovation are final",
-                    "• Winners will be announced at the Grand Closing Ceremony", 
-                    "• Prizes include magical artifacts and research funding",
-                    "• All participants receive certificates of magical achievement"
+                    "• Winners will be announced at the Grand Closing Ceremony"
                   ].map((rule, index) => (
                     <motion.li
                       key={index}
@@ -612,7 +609,7 @@ const Index = () => {
             </motion.p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <MagicalCard>
               <div className="text-center">
                 <div className="w-16 h-16 bg-gradient-magical rounded-full mx-auto mb-4 flex items-center justify-center">
@@ -625,7 +622,7 @@ const Index = () => {
                   transition={{ delay: 0.3, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  Professor Albus Innovatus
+                  Paulin.A
                 </motion.h3>
                 <motion.p 
                   className="text-magical-gold mb-4 text-shadow-glow"
@@ -634,7 +631,7 @@ const Index = () => {
                   transition={{ delay: 0.4, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  Chief Innovation Officer
+                  Event Coordinator
                 </motion.p>
                 <div className="space-y-2 text-sm text-magical-navy-deep font-medium">
                   <motion.div 
@@ -645,7 +642,7 @@ const Index = () => {
                     viewport={{ once: true }}
                   >
                     <Phone className="w-4 h-4 mr-2 text-magical-gold" />
-                    <span>+1 (555) MAGIC-01</span>
+                    <span>9677713438</span>
                   </motion.div>
                   <motion.div 
                     className="flex items-center justify-center text-shadow-sm"
@@ -655,7 +652,7 @@ const Index = () => {
                     viewport={{ once: true }}
                   >
                     <Mail className="w-4 h-4 mr-2 text-magical-gold" />
-                    <span>albus@gringotts-vault.magic</span>
+                    <span>paulinaruldoss@gmail.com</span>
                   </motion.div>
                 </div>
               </div>
@@ -673,7 +670,7 @@ const Index = () => {
                   transition={{ delay: 0.7, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  Luna Creativus
+                  Reethu.V
                 </motion.h3>
                 <motion.p 
                   className="text-magical-gold mb-4 text-shadow-glow"
@@ -682,7 +679,7 @@ const Index = () => {
                   transition={{ delay: 0.8, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  Innovation Challenge Director
+                  Event Coordinator
                 </motion.p>
                 <div className="space-y-2 text-sm text-magical-navy-deep font-medium">
                   <motion.div 
@@ -693,7 +690,7 @@ const Index = () => {
                     viewport={{ once: true }}
                   >
                     <Phone className="w-4 h-4 mr-2 text-magical-gold" />
-                    <span>+1 (555) MAGIC-02</span>
+                    <span>9094947826</span>
                   </motion.div>
                   <motion.div 
                     className="flex items-center justify-center text-shadow-sm"
@@ -703,7 +700,55 @@ const Index = () => {
                     viewport={{ once: true }}
                   >
                     <Mail className="w-4 h-4 mr-2 text-magical-gold" />
-                    <span>luna@gringotts-vault.magic</span>
+                    <span>reethu.aiml.2022@gmail.com</span>
+                  </motion.div>
+                </div>
+              </div>
+            </MagicalCard>
+
+            <MagicalCard>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-magical rounded-full mx-auto mb-4 flex items-center justify-center">
+                  <Users className="w-8 h-8 text-parchment" />
+                </div>
+                <motion.h3 
+                  className="text-xl font-magical text-magical-navy mb-2 text-shadow-md animate-text-float"
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: 1.1, duration: 0.5 }}
+                  viewport={{ once: true }}
+                >
+                  Valli Viswa Varshini.M
+                </motion.h3>
+                <motion.p 
+                  className="text-magical-gold mb-4 text-shadow-glow"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  transition={{ delay: 1.2, duration: 0.5 }}
+                  viewport={{ once: true }}
+                >
+                  Event Coordinator
+                </motion.p>
+                <div className="space-y-2 text-sm text-magical-navy-deep font-medium">
+                  <motion.div 
+                    className="flex items-center justify-center text-shadow-sm"
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 1.3, duration: 0.4 }}
+                    viewport={{ once: true }}
+                  >
+                    <Phone className="w-4 h-4 mr-2 text-magical-gold" />
+                    <span>6382897656</span>
+                  </motion.div>
+                  <motion.div 
+                    className="flex items-center justify-center text-shadow-sm"
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 1.4, duration: 0.4 }}
+                    viewport={{ once: true }}
+                  >
+                    <Mail className="w-4 h-4 mr-2 text-magical-gold" />
+                    <span>valliviswavarshini@gmail.com</span>
                   </motion.div>
                 </div>
               </div>
