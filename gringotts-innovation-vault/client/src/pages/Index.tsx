@@ -349,9 +349,9 @@ const Index = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1.0, duration: 0.8 }}
               >
-                Join us for a day of magical innovation, where participants tackle the legendary 
-                <strong className="text-magical-gold text-shadow-glow animate-text-glow"> "Unlock the Vaults"</strong> challenge and showcase their visions 
-                in the <strong className="text-magical-gold text-shadow-glow animate-text-glow">"Vault of Vision"</strong>.
+                Join us for a day of magical innovation,<br/>
+                where participants tackle the legendary <strong className="text-magical-gold text-shadow-glow animate-text-glow">"Unlock the Vaults"</strong> challenge<br/>
+                and showcase their visions in the <strong className="text-magical-gold text-shadow-glow animate-text-glow">"Vault of Vision"</strong>.
               </motion.p>
             </div>
           </ScrollContainer>
