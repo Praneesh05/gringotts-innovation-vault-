@@ -42,10 +42,9 @@ const Index = () => {
     },
     {
       title: "Challenge Format",
-      content: `• Duration: 2 hours of intensive problem-solving
+      content: `• Duration: 1 hour of intensive problem-solving
       • Team Size: 2-3 magical minds working together
-      • Venue: The Grand Hall of Mysteries
-      • Equipment: All magical tools provided
+      • Venue: St.Joseph's college of engineering 12th block
 
       Prepare to unlock secrets that have been hidden for centuries!`
     },
@@ -265,7 +264,8 @@ const Index = () => {
                   When
                 </motion.h4>
                 <motion.p
-                  className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
+                  className="text-center text-lg leading-relaxed font-medium"
+                  style={{color:"black"}}
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.5 }}
@@ -298,7 +298,8 @@ const Index = () => {
                   Where
                 </motion.h4>
                 <motion.p
-                  className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
+                  className="text-center text-lg leading-relaxed font-medium"
+                  style={{color:"black"}}
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.6 }}
@@ -331,7 +332,8 @@ const Index = () => {
                   Who
                 </motion.h4>
                 <motion.p
-                  className="text-center text-lg leading-relaxed text-magical-gold text-shadow-glow animate-text-glow font-medium"
+                  className="text-center text-lg leading-relaxed font-medium"
+                  style={{color:"black"}}
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.7 }}
@@ -342,9 +344,10 @@ const Index = () => {
               </motion.div>
             </div>
 
-            <div className="prose prose-lg max-w-none text-magical-navy-deep"style={{color:"black"}}>
+            <div className="prose prose-lg max-w-none" style={{color:"black"}}>
               <motion.p 
-                className="text-center mt-4 text-magical-navy-deep font-medium text-shadow-sm"
+                className="text-center mt-4 font-medium"
+                style={{color:"black"}}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1.0, duration: 0.8 }}
