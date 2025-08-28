@@ -783,7 +783,7 @@ const Index = () => {
             </div>
 
             <p className="text-magical-gold font-magical mb-2">
-              © 2024 Gringotts Innovation Vault
+              © 2025 Gringotts Innovation Vault
             </p>
             <p className="text-sm text-secondary-foreground/80">
               Where Genius Dares and Magic Decides
